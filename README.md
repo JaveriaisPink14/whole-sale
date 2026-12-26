@@ -19,7 +19,7 @@ A full-stack Next.js + PostgreSQL (Neon & Drizzle ORM) wholesale battery storefr
    ```bash
    pnpm install
    ```
-2. Configure `.env.local` with `DATABASE_URL`, `BETTER_AUTH_SECRET`, `ADMIN_USERNAME`, and `ADMIN_PASSWORD`.
+
 3. Run the development server:
    ```bash
    pnpm dev
